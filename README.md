@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ally Aoki</h1>
-<h3 align="center">A Master's of Engineering Student in Computer Science at Oregon State University with an interest in embedded systems.</h3>
+<h3 align="center">A Master's of Engineering Student in Computer Science at Oregon State University with an interest in embedded systems and mechatronic engineering.</h3>
 
 - 🔭 I’m currently working on [Arduino MP3 Player](https://github.com/aokiam/arduino-mp3-player)
 
